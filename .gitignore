@@ -1,0 +1,33 @@
+# Extracted APKs and proprietary binaries
+Quivly-apk/
+*.apk
+*.aab
+*.apks
+*.xapk
+*.dex
+*.so
+*.arsc
+
+# Raw extracted artifacts / temporary scratch outputs
+extracted/
+scratch/
+*.raw.xml
+
+# Local device screenshots (may contain personal stickers/notifications)
+screenshots/
+adb_screens/
+
+# Credentials, signing, and local environment
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.p12
+google-services.json
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
